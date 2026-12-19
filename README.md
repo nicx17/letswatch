@@ -24,7 +24,7 @@ Lets Watch is a local-first watch-party app for self-hosted environments. Each v
 
 ## Prerequisites
 
-- Node.js 22.18 or newer, which can run TypeScript natively. CI runs on Node 22 and 24, and `.nvmrc` pins Node 26 for local development.
+- Node.js 22.18 or newer to run the server with native TypeScript type stripping (`22.22.2+` on Node 22, `24.15.0+` on Node 24, or `26+` to run client tests with `jsdom`). CI runs on Node 22 and 24, and `.nvmrc` pins Node 26 for local development.
 - npm 10 or newer.
 
 ## Local Development
