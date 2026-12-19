@@ -16,6 +16,10 @@ updates:
     commit-message:
       prefix: "chore"
       include: "scope"
+    ignore:
+      # typescript-eslint@8 peer dependency requires typescript >=4.8.4 <6.1.0
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
 
   # Maintain dependencies for the Node.js Express server
   - package-ecosystem: "npm"
